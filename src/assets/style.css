@@ -1,0 +1,193 @@
+/* Container Styles */
+.container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;
+}
+
+/* Table Styles */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.data-table thead {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.data-table th {
+  padding: 15px 12px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.data-table td {
+  padding: 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Row Styles */
+.parent-row {
+  background-color: #f8fafc;
+  font-weight: 600;
+}
+
+.parent-row:hover {
+  background-color: #f1f5f9;
+}
+
+.child-row {
+  background-color: #ffffff;
+}
+
+.child-row:hover {
+  background-color: #f9fafb;
+}
+
+.total-row {
+  background: linear-gradient(135deg, #ffeaa7 0%, #fab1a0 100%);
+  font-weight: bold;
+  border-top: 3px solid #fdcb6e;
+}
+
+/* Cell Styles */
+.label-cell {
+  font-weight: 500;
+  color: #374151;
+}
+
+.value-cell {
+  font-weight: 600;
+  color: #1f2937;
+  text-align: right;
+  font-family: 'Courier New', monospace;
+}
+
+.input-cell {
+  text-align: center;
+}
+
+.button-cell {
+  text-align: center;
+}
+
+.variance-cell {
+  font-weight: 600;
+  text-align: right;
+  color: #059669;
+}
+
+/* Input Field Styles */
+.input-field {
+  width: 80px;
+  padding: 8px;
+  border: 2px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* Button Styles */
+.btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.btn-percent {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.btn-percent:hover {
+  background: linear-gradient(135deg, #5a6fd8 0%, #6a4190 100%);
+}
+
+.btn-direct {
+  background: linear-gradient(135deg, #00b894 0%, #00a085 100%);
+  color: white;
+}
+
+.btn-direct:hover {
+  background: linear-gradient(135deg, #00a085 0%, #009076 100%);
+}
+
+/* Utility Classes */
+.font-bold {
+  font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    padding: 10px;
+  }
+  
+  .data-table {
+    font-size: 12px;
+  }
+  
+  .data-table th,
+  .data-table td {
+    padding: 8px 6px;
+  }
+  
+  .btn {
+    padding: 6px 12px;
+    font-size: 10px;
+  }
+  
+  .input-field {
+    width: 60px;
+    padding: 6px;
+  }
+}
+
+/* Animation for row hover */
+.data-table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+/* Zebra striping alternative */
+.data-table tbody tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+.data-table tbody tr:nth-child(odd) {
+  background-color: #ffffff;
+}
